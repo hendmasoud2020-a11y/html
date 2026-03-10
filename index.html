@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hend Masoud</title>
+<style>
+button:disabled {
+background-color: gray;
+color: white;
+cursor: not-allowed;
+}
+button:enabled {
+background-color: blue;
+color: white;
+}
+</style>
+</head>
+<body>
+
+<h1>Hend Masoud</h1>
+<h2>ID: 512395286</h2>
+
+<p>
+Hello! My name is Hend Masoud. 
+I am a university student who loves learning new skills and improving myself.
+</p>
+
+<img src="https://via.placeholder.com/200" width="200" alt="Profile Image">
+
+<br><br>
+
+<a href="https://www.google.com" target="_blank">
+Visit Google
+</a>
+
+<br><br>
+
+<form>
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name" oninput="checkInputs()"><br><br>
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" oninput="checkInputs()"><br><br>
+
+<button id="submitBtn" disabled>Submit</button>
+</form>
+
+<script>
+function checkInputs(){
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+if(name !== "" && email !== ""){
+document.getElementById("submitBtn").disabled = false;
+}else{
+document.getElementById("submitBtn").disabled = true;
+}
+}
+</script>
+
+</body>
+</html>
